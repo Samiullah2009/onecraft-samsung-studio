@@ -1,0 +1,6 @@
+{
+  "name": "OneCraft",
+  "description": "Lightweight Samsung One UI customization studio for lock screen clocks, live wallpapers, MP3 ringtones, custom vibration patterns, and gesture navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
